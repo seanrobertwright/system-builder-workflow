@@ -17,7 +17,7 @@ Each video opens in GitHub's player.
 | Animation | What it shows |
 |---|---|
 | [The map](hackathon-show/out/01-map.mp4) | The whole workflow: your folders, the unattended run, the optional AI judge, the candidate and the separate owner gate to Master |
-| [Twelve copies become one](hackathon-show/out/02-one-copy.mp4) | The same file in four places becomes one verified copy, with every source path kept, filed by program and linked to its records and a finding |
+| [Many copies become one](hackathon-show/out/02-one-copy.mp4) | The same file in four places becomes one verified copy, with every source path kept, filed by program and linked to its records and a finding |
 | [The AI only judges](hackathon-show/out/03-ai-loop.mp4) | A script opens a batch, a model with no tools judges it, a script stores an unapproved suggestion; restricted items never leave the queue |
 | [Gaps: coverage, not compliance](hackathon-show/out/04-gap-screen.mp4) | An expected document gets one of seven statuses; a missing one gets a landing folder, an unknown site fact becomes a question |
 | [You accept, separately](hackathon-show/out/05-accept-gate.mp4) | The run ends on its own; you accept a run ID and digest, every file is re-verified, and Master is swapped with a backup |

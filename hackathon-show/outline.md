@@ -11,7 +11,7 @@ Suggested prompts written from the animations. Replace them with your own words.
 - One Archon workflow runs unattended from preflight to a reviewable candidate, and never promotes anything
 - AI is optional and only judges; acceptance is a separate owner action
 
-### Twelve copies become one
+### Many copies become one
 **Animations:** 02-one-copy
 **Say:**
 - The same procedure shows up 12 times; same bytes, same hash

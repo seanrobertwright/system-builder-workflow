@@ -9,7 +9,7 @@ Facts (archon-ehs-document-consolidation, docs/validation-results.md and EHS-Wor
 from kit import *  # noqa: F401,F403
 from kit import Comp, tw, centres, node, glow_el, line_el, _rgba
 
-c = Comp("02-one-copy", "Twelve copies become one", "The workflow", "",
+c = Comp("02-one-copy", "Many copies become one", "The workflow", "",
          "The same procedure in four places is staged once, by program, with every source kept")
 tk = c.tk; A = c.add
 

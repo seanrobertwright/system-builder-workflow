@@ -1,4 +1,4 @@
-<!doctype html><html><head><title>Twelve copies become one</title><meta charset="utf-8"><style>*{margin:0;padding:0;box-sizing:border-box}
+<!doctype html><html><head><title>Many copies become one</title><meta charset="utf-8"><style>*{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1920px;height:1080px;overflow:hidden;background:#07090F}
 #root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#07090F;font-family:Inter,sans-serif}
 .scene{position:absolute;inset:0;opacity:0;overflow:hidden;color:#F5F7FB}
@@ -495,7 +495,7 @@ window.__timelines["02-one-copy"]=tl;</script><script>
 (function(){
   // Player: the first step plays when the page opens; every step then WAITS at its end until Space / Right; it stops
   // picture END_HOLD s, fades and loops. Space (or a click) freezes / resumes. Right / Left jump a step. M or Esc: the map.
-  var NAME="02-one-copy", BEATS=[0.0, 2.0, 5.3, 9.6], PREV="01-map.html", NEXT="03-ai-loop.html", TITLE="Twelve copies become one", LAB=["Start", "Same file, four places", "One verified copy, every path kept", "Filed by program, linked to records and a finding"];
+  var NAME="02-one-copy", BEATS=[0.0, 2.0, 5.3, 9.6], PREV="01-map.html", NEXT="03-ai-loop.html", TITLE="Many copies become one", LAB=["Start", "Same file, four places", "One verified copy, every path kept", "Filed by program, linked to records and a finding"];
   var STEP_HOLD=1.0, END_HOLD=5.0, LAST=BEATS.length-1;
   var tl=window.__timelines[NAME]; var i=0, seg=null, timer=null, paused=false, holdEnd=0, waiting=false;   // waiting: at the end of a step, until Space
   var stage=document.getElementById('stage'), fade=document.getElementById('fade'), hud=document.getElementById('hud'), pz=document.getElementById('pz');
