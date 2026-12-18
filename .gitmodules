@@ -1,0 +1,3 @@
+[submodule "archon-ehs-document-consolidation"]
+	path = archon-ehs-document-consolidation
+	url = https://github.com/seanrobertwright/archon-ehs-document-consolidation.git

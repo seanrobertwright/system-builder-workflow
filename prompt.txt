@@ -1,0 +1,24 @@
+Read the following three files in their entirety:
+
+- EHS-Workflow-Spec.md
+- EHS-Builder-Prompt.md
+- EHS-Run-Brief.md
+
+Use EHS-Builder-Prompt.md as your implementation instructions
+and EHS-Workflow-Spec.md as the supporting requirements
+specification.
+
+Build the complete Archon workflow. Inspect my installed
+Archon version and its supported capabilities before writing
+any workflow definitions.
+
+Work autonomously through each implementation milestone.
+Implement, test, validate, and correct issues as you go.
+Do not stop after producing a plan.
+
+Use synthetic test data exclusively during development.
+Do not process my actual EHS documents yet.
+
+When finished, provide a demonstration, validation results,
+known limitations, and exact instructions for running the
+completed workflow through Archon.
