@@ -10,9 +10,11 @@ anything on its own.
 
 ## Watch the animations
 
-[![The map: the whole workflow, from your folders to an accepted Master](hackathon-show/present/thumbs/01-map.jpg)](hackathon-show/out/01-map.mp4)
+[![All five animations, played in order and looping: the map, many copies become one, the AI only judges, gaps, and the acceptance gate](hackathon-show/out/reel.gif)](hackathon-show/out/reel.mp4)
 
-Each video opens in GitHub's player.
+The reel above plays all five animations in order. Click it for the full-quality MP4
+([reel.mp4](hackathon-show/out/reel.mp4)); on GitHub, download it from the file page to watch it.
+Each animation is also its own video:
 
 | Animation | What it shows |
 |---|---|
@@ -38,13 +40,9 @@ The videos are backups of an interactive show. To present it live, see [Present 
 5. **Autonomous build.** [prompt.txt](prompt.txt) hands the three documents to Claude Code, which
    built, tested and documented the workflow.
 
-The result lives in the
-[archon-ehs-document-consolidation](https://github.com/seanrobertwright/archon-ehs-document-consolidation)
-submodule, with its own operator guide and validation results.
-
-```sh
-git clone --recurse-submodules https://github.com/seanrobertwright/system-builder-workflow.git
-```
+The result lives in the [archon-ehs-document-consolidation](archon-ehs-document-consolidation)
+submodule, with its own operator guide and validation results. Clone with `--recurse-submodules` to
+get it, or run `git submodule update --init` in an existing clone.
 
 ## Present the show
 
@@ -80,6 +78,7 @@ python a02_one_copy.py --audit --snap beats   # rebuild the page, check the layo
 node deepcheck.mjs 02-one-copy                 # check drawn text, lines and padding
 python build_show.py                           # rebuild the map, grid and presenter view
 python a02_one_copy.py --render                # re-render the MP4 backup into out/
+python ../make_reel.py                         # rebuild out/reel.mp4 and the README's reel.gif (needs ffmpeg)
 ```
 
 On Windows, set `PYTHONIOENCODING=utf-8` first. The presenting order is in
