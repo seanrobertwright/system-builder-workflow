@@ -10,10 +10,10 @@ anything on its own.
 
 ## Watch the animations
 
-**[Open the interactive explainer](https://seanrobertwright.github.io/system-builder-workflow/)**:
-the live show in your browser. Click any part of the map to open its animation, press Space to play
-each step, and press M to come back to the map. The [presenter view](https://seanrobertwright.github.io/system-builder-workflow/presenter.html)
-drives it from a second window.
+**The interactive explainer is live:** open the **Website** link in the About panel at the top
+right of this repository's page. Click any part of the map to open its animation, press Space to
+play each step, and press M to come back to the map. Add `presenter.html` to that address for the
+presenter view, which drives the show from a second window.
 
 [![All five animations, played in order and looping: the map, many copies become one, the AI only judges, gaps, and the acceptance gate](hackathon-show/out/reel.gif)](hackathon-show/out/reel.mp4)
 
